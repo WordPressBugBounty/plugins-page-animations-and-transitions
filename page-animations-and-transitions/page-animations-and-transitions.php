@@ -2,7 +2,7 @@
 /* 
 Plugin Name: Page Animations And Transitions
 Description: Page Animations And Transition is provide multiple Animation effect to your WordPress site. Show your page with stylish transition.
-Version: 2.4.9  
+Version: 2.5.0
 Author: weblizar
 Author URI: https://weblizar.com/plugins/
 Plugin URI: https://wordpress.org/plugins/page-animations-and-transitions/
@@ -130,7 +130,7 @@ function weblizar_page_anim_class_names($classes)
 
 	$wl_page_trans_options = get_option('wl_page_trans_options');
 	extract($wl_page_trans_options);
-	// $weblizar_page_in_trans = 'animate__backInDown';
+	$weblizar_page_in_trans = 'animate__backInDown';
 
 	if (((int) $weblizar_pre_load_switch != 2) && ($weblizar_page_in_trans !== 'none')) {
 		$classes[] = 'animate__animated ' . $weblizar_page_in_trans;
